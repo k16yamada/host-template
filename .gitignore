@@ -1,0 +1,54 @@
+# 子リポジトリ（このホスト直下に並べてクローンする独立リポ）
+# scripts/init-host.sh --repos "..." で自動追記される
+# CHILD_REPOS_GITIGNORE_START
+# CHILD_REPOS_GITIGNORE_END
+
+# 資格情報（読まない・コミットしない）
+.env
+.env.*
+
+# エージェントのローカル設定・個人のメモ（.claude/skills は init-host.sh がシンボリックリンク生成）
+.claude/
+CLAUDE.local.md
+AGENTS.local.md
+*.local.md
+.yomiyasu/
+.unslop-anything/
+
+# ボトムの暗黙の前提（完了時に wiki へ移して削除する）
+work/assumptions.md
+
+# OS・ツールの生成物
+.DS_Store
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# 使い捨て worktree・退避クローン・検証スクリーンショット
+.worktrees/
+*-wt-*/
+*-fresh-clone/
+*_verify_shots/
+
+# 手元のデータ・ローカル DB・重いメディア
+data/
+tailgram.db*
+*.mp4
+*.webm
+*.wav
+
+# LLM wiki（wiki/CLAUDE.md 参照）: 原文は許可サブフォルダのみ git 管理、pages/ は git 管理
+wiki/raw/*
+!wiki/raw/repo/
+!wiki/raw/papers/
+!wiki/raw/reference/
+!wiki/raw/inbox/
+wiki/raw/inbox/*
+!wiki/raw/inbox/decisions/
+!wiki/raw/inbox/decks/
+!wiki/raw/inbox/ideas/
+!wiki/raw/inbox/research/
+!wiki/raw/inbox/external/
+wiki/raw/confidential/
+wiki/.obsidian/
+docs/reference/

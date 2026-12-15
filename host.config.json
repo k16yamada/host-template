@@ -1,0 +1,11 @@
+{
+  "hostName": "{{HOST_NAME}}",
+  "modules": {
+    "wiki": true,
+    "hooks": true,
+    "designGate": false
+  },
+  "designRepos": [],
+  "childRepos": [],
+  "vaultPath": "/home/kyamada/code/kyamada-vault"
+}

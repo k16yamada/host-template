@@ -1,0 +1,23 @@
+{
+  "harness-4layer": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ../tools/hooks/harness_guard.py --event session_start --format antigravity",
+        "timeout": 10
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "run_command|write_file|edit_file|write_to_file|replace_file_content|multi_replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ../tools/hooks/harness_guard.py --event pre_tool_use --format antigravity",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
