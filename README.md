@@ -39,7 +39,7 @@ git add -A && git commit -m "chore: initialize <project>-host from host-template
 |---|---|---|
 | `AGENTS.md` / `CLAUDE.md` | 必須コア | 意思決定原則・PR 駆動ゲート・データ境界・HDD 保護/Orca 安定稼働ルール |
 | `host.config.json` | 必須コア | ホスト名・有効モジュール・子リポ・デザイン系リポ・vault パスの正本 |
-| `.agents/skills/` + `skills-lock.json` | 必須コア | コア 3 本（`pstack`・`yomiyasu`・`imozuru`）。`init-host.sh` が `.claude/skills/` リンクを生成 |
+| `.agents/skills/` + `skills-lock.json` | 必須コア | `innerface-host` 継承の 29 スキル（開発・調査＋デザイン系一式）。`init-host.sh` が `.claude/skills/` リンクを生成 |
 | `scripts/init-host.sh` | 初期化 | モジュール ON/OFF・プレースホルダ置換・`.claude/settings.local.json` 生成・任意スキル導入 |
 | `wiki/` | 選択（`--with-wiki`） | Karpathy 3 層 LLM wiki（`CLAUDE.md`・`pages/overview.md`・`tools/{sync,ingest,hubs,index,lint,query,update}`） |
 | `tools/hooks/` + `.agents/hooks.json` | 選択（`--with-hooks`） | `harness_guard.py`（メモリ書込禁止・`work/assumptions.md` マージ抑止・SessionStart 方針注入）＋単体テスト |

@@ -32,7 +32,7 @@ Usage: bash scripts/init-host.sh [options]
   --name <host-name>          ホスト名（省略時は現在のディレクトリ名）
   --with-wiki | --no-wiki     LLM wiki (wiki/) を残す / 削除する
   --with-hooks | --no-hooks   保護フック (tools/hooks/ + .agents/hooks.json) を残す / 削除する
-  --with-design | --no-design デザイン 2 段階目視ゲート有効化 + デザイン系スキル導入
+  --with-design | --no-design デザイン 2 段階目視ゲート有効化（デザイン系スキルは標準同梱済）
   --with-docs-jp | --no-docs-jp 日本語文書スキル (coji/natural-japanese) を導入
   --repos "a,b,c"             直下に並べる子リポジトリ名（カンマ区切り）
   --design-repos "a,b"        デザインゲート対象の子リポジトリ名（カンマ区切り）
@@ -79,7 +79,7 @@ if [ "$NON_INTERACTIVE" -eq 0 ]; then
   HOST_NAME=${HOST_NAME:-$DEFAULT_NAME}
   WITH_WIKI=$(ask_yn "LLM wiki (wiki/) を有効にしますか?" "Y")
   WITH_HOOKS=$(ask_yn "保護フック (harness_guard.py) を有効にしますか?" "Y")
-  WITH_DESIGN=$(ask_yn "デザインレビューゲート＋デザイン系スキルを導入しますか?" "n")
+  WITH_DESIGN=$(ask_yn "デザイン 2 段階目視ゲートを有効にしますか?（デザイン系スキルは標準同梱済）" "n")
   WITH_DOCS_JP=$(ask_yn "日本語文書スキル (coji/natural-japanese) を導入しますか?" "n")
   read -r -p "直下に並べる子リポジトリ名（カンマ区切り、無ければ空）: " REPOS_CSV
   if [ "$WITH_DESIGN" -eq 1 ]; then
@@ -248,20 +248,6 @@ install_skill_pack() {
 }
 
 if [ "$SKIP_INSTALL" -eq 0 ]; then
-  if [ "$WITH_DESIGN" -eq 1 ]; then
-    for pack in \
-      emilkowalski/skills \
-      nextlevelbuilder/ui-ux-pro-max-skill \
-      Leonxlnx/taste-skill \
-      enesozturk/dimensional-drawing \
-      elayadesign/ai-design-skills \
-      pbakaus/impeccable \
-      jakubkrehel/make-interfaces-feel-better \
-      kaankiziltug/logo-design-skill \
-      erkamyaman/unslop-anything; do
-      install_skill_pack "$pack"
-    done
-  fi
   if [ "$WITH_DOCS_JP" -eq 1 ]; then
     install_skill_pack "coji/natural-japanese"
   fi
