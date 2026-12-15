@@ -11,7 +11,7 @@ description: "Unified web animation, choreography, gestures, performance, vocabu
 
 1. Identify the user's motion task from the routing table below.
 2. Read **only** the matching reference file(s) in `references/` before proposing or editing code.
-3. Also align with `innerface-design/DESIGN.md` and `wiki/pages/concepts/デザインの規則.md` (`transition: all` 禁止、`:active` の `scale(0.97)`、`prefers-reduced-motion` 対応など) when working inside `innerface` repositories.
+3. Also align with the target project's `DESIGN.md` or motion rules (e.g. avoid `transition: all`, support `prefers-reduced-motion`) when present.
 
 ## Routing Table
 

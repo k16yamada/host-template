@@ -6,14 +6,14 @@ disable-model-invocation: true
 
 # Filming Software (Consolidated)
 
-> **配布元と独自統合の記録**: 本スキルは `ibelick/skills`（GitHub, MIT License, commit `aa3806d9817883d1c9d7a0a31d14d22d2da06571`）に含まれる 3 スキル（`filming-software`, `photographing-software`, `device-frames`）を 1 つの入口に統合し、`innerface` の運用規約に合わせた優先注記を加えて手元管理するため、`skills-lock.json` から外している。
+> **配布元と独自統合の記録**: 本スキルは `ibelick/skills`（GitHub, MIT License, commit `aa3806d9817883d1c9d7a0a31d14d22d2da06571`）に含まれる 3 スキル（`filming-software`, `photographing-software`, `device-frames`）を 1 つの入口に統合し、ホスト運用規約に合わせた優先注記を加えて手元管理するため、`skills-lock.json` から外している。
 
-## innerface 優先ルール（原典既定より常に優先）
+## ホスト優先ルール（原典既定より常に優先）
 
-1. **ハイ方針と音響の優先**: 原典は「音声なし（No sound unless supplied）」を既定とするが、`innerface` の動画ハイ方針（`wiki/raw/inbox/decisions/2026-12-05_12-11相談スライドと動画のハイ方針確定.md` 等）で SE（キーボード打鍵音・鍵切替・トランジション等、BGM なし）や構成・確定コピーが決まっている場合は、常にハイ方針を優先する。
-2. **配置先とバイナリ保管（`AGENTS.md` 準拠）**: 生成スクリプト、HTML/CSS、タイムライン設定、ライセンス記録（`licenses.md` 等）は `innerface-design` 配下へ置いてコミットする。`*.mp4`・`*.webm`・`*.wav` 等の重いバイナリは `.gitignore` で除外しつつ、`/tmp/` には置かず永続ディレクトリ（リポ内 `work/` や `~/work/innerface-media/` 等）へ出力・保管する。
-3. **セキュリティとデータ境界（`AGENTS.md` 準拠）**: 研究参加者の生データ、資格情報、非公開実名、および `innerface` の復号鍵フラグメント（`#k=...`）や非公開コンテキストは撮影・収録対象に絶対含めない（デモ用ダミーデータまたは公開許可済みデータのみを使用する）。
-4. **造形・書体・表記の整合**: テロップ・背景・UI モックを併用する場合は `innerface-design/DESIGN.md` と `wiki/pages/concepts/デザインの規則.md`（サービス名は全面小文字 `innerface`、`Space Grotesk` + `Noto Sans JP`、ウォームテック配色・粒状）に従う。
+1. **プロジェクト方針の優先**: 原典は「音声なし（No sound unless supplied）」を既定とするが、プロジェクト側の方針文書で SE・構成・確定コピーが決まっている場合は常にプロジェクト方針を優先する。
+2. **配置先とバイナリ保管（`AGENTS.md` 準拠）**: 生成スクリプト・HTML/CSS・タイムライン設定・ライセンス記録（`licenses.md` 等）は対象リポジトリ配下にコミットする。`*.mp4`・`*.webm`・`*.wav` 等の重いバイナリは `.gitignore` で除外しつつ、OS 再起動で消える `/tmp/` には置かず永続ディレクトリ（リポ内 `work/` 等）へ出力・保管する。
+3. **セキュリティとデータ境界（`AGENTS.md` 準拠）**: 資格情報・トークン・非公開実名・研究参加者の生データ・非公開コンテキストは撮影・収録対象に絶対含めない（デモ用ダミーデータまたは公開許可済みデータのみを使用する）。
+4. **造形・書体・表記の整合**: テロップ・背景・UI モックを併用する場合は、対象プロジェクトの `DESIGN.md` やデザイン規約が存在すればそれに従う。
 
 ## Routing & Companion References
 

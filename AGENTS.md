@@ -54,7 +54,7 @@
 
 ## スキル
 
-- 標準同梱（29 スキル、`innerface-host` 構成を継承）: 開発・調査系（`pstack` 選抜＋統合版 `engineering-principles`・`yomiyasu`・`imozuru`・`security-audit`）およびデザイン・UI 系（`emilkowalski/skills`＋統合版 `web-motion`・`impeccable`・`unslop-anything`・`landing-page-design`・`logo-design`・`filming-software`）。
+- 標準同梱（29 スキル）: 開発・調査系（`pstack` 選抜＋統合版 `engineering-principles`・`yomiyasu`・`imozuru`・`security-audit`）およびデザイン・UI 系（`emilkowalski/skills`＋統合版 `web-motion`・`impeccable`・`unslop-anything`・`landing-page-design`・`logo-design`・`filming-software`）。
 - 実体は `.agents/skills/`、ローカルの `.claude/skills/`（`.gitignore` 対象）はそこへのシンボリックリンク、配布元は `skills-lock.json`。
 - 配布元から分けて手元で調整・統合した 4 スキル（`imozuru`・`web-motion`・`engineering-principles`・`filming-software`）は `skills-lock.json` から外して管理する。
 - スキルを足すときは `npx skills add <配布元> -a universal claude-code -s '*' -y`。

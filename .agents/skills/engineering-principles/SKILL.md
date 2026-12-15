@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Engineering Principles (Consolidated)
 
-> **配布元と独自統合の記録**: 本スキルは `backnotprop/pstack`（GitHub）の `principle-*` 24 スキルをカテゴリ別の 1 スキルに統合して手元管理するため、`skills-lock.json` から外している。`innerface-host` の `AGENTS.md`（4 層ハーネス、最小テスト原則、判断材料がない事項は山田へ確認）が常に優先する。
+> **配布元と独自統合の記録**: 本スキルは `backnotprop/pstack`（GitHub）の `principle-*` 24 スキルをカテゴリ別の 1 スキルに統合して手元管理するため、`skills-lock.json` から外している。ホストリポジトリの `AGENTS.md`（意思決定原則、最小テスト原則、判断材料がない事項は山田へ確認）が常に優先する。
 
 ## How to Use
 

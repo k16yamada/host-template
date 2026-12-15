@@ -51,4 +51,4 @@ The human supervises asynchronously. Agents must stay unblocked. Make reasonable
 - Reversible actions (write code, edit notes, split tasks) should proceed without blocking.
 - Product direction comes from the human. Execution should not block.
 
-> **innerface-host 運用注記**: `AGENTS.md` の規約が常に優先する。事前情報から判断できる可逆作業は自律的に進めるが、ハイハイ／ハイ層の方針や判断材料がない事項は勝手に決めず山田へ確認する。
+> **ホスト運用注記**: ホストリポジトリの `AGENTS.md` の規約が常に優先する。事前情報から判断できる可逆作業は自律的に進めるが、上位方針や判断材料がない事項は勝手に決めず山田へ確認する。
